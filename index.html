@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OptiCAM Nexus | Engineer-Built Inventor Automation</title>
+    
+    <!-- الأيقونة التي تظهر في تبويب المتصفح -->
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        .star-bg {
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        .hero-glow {
+            background: radial-gradient(circle at center, rgba(139, 92, 246, 0.15) 0%, transparent 70%);
+        }
+    </style>
+</head>
+<body class="bg-black text-white font-sans star-bg">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-cogs text-white text-sm"></i>
+                </div>
+                <span class="text-xl font-bold tracking-tight">OptiCAM Nexus</span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-400">
+                <a href="#home" class="hover:text-white transition">Home</a>
+                <a href="#features" class="hover:text-white transition">Features</a>
+                <a href="#developer" class="hover:text-white transition">About Developer</a>
+                <a href="#contact" class="bg-indigo-600 text-white px-5 py-2.5 rounded-md hover:bg-indigo-700 transition font-semibold">Request Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-40 pb-20 overflow-hidden hero-glow">
+        <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-semibold mb-8 uppercase tracking-widest">
+                <i class="fas fa-bolt text-yellow-400"></i> Engineered for Manufacturing Speed
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-8 leading-[1.1] tracking-tight">
+                Stop Manual BOM Errors.<br>Automate Your CAD-to-CAM.
+            </h1>
+            <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+                A powerful Autodesk Inventor add-in designed to cut CAM preparation time by 80% and guarantee 100% error-free documentation for furniture production.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#contact" class="w-full sm:w-auto bg-indigo-600 text-white px-8 py-4 rounded-md font-bold hover:bg-indigo-700 transition-all">
+                    Request Free Trial <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                <a href="#features" class="w-full sm:w-auto px-8 py-4 rounded-md font-bold border border-white/20 hover:bg-white/10 transition">
+                    Explore Features
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Demo Section -->
+    <section class="py-10">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="rounded-xl border border-white/10 overflow-hidden bg-zinc-900 shadow-2xl shadow-indigo-500/20">
+                <video class="w-full h-auto" autoplay loop muted controls>
+                    <source src="assets/video/demo.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="py-12 border-t border-white/5 text-center">
+        <div class="max-w-5xl mx-auto px-6">
+            <span class="text-gray-500 text-sm font-semibold tracking-widest uppercase block mb-8">Built With Industry Standards</span>
+            <div class="flex flex-wrap justify-center items-center gap-12 text-gray-400 text-2xl">
+                <div class="flex items-center gap-2"><i class="fab fa-python text-3xl"></i> <span class="text-lg font-bold">Python</span></div>
+                <div class="flex items-center gap-2"><i class="fas fa-cube text-3xl"></i> <span class="text-lg font-bold">Inventor API</span></div>
+                <div class="flex items-center gap-2"><i class="fab fa-windows text-3xl"></i> <span class="text-lg font-bold">Windows</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 border-t border-white/5 bg-zinc-950/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-indigo-500 font-bold tracking-widest uppercase text-xs">Core Capabilities</span>
+                <h2 class="text-4xl font-bold mt-4">Engineering Automation Excellence</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-black border border-white/10 p-8 rounded-2xl hover:border-indigo-500/50 transition flex flex-col">
+                    <div class="mb-6 flex-1">
+                        <img src="assets/services/bom_table.png" alt="BOM Automation" class="w-full h-48 object-cover rounded-lg border border-white/5 bg-zinc-900">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Instant BOM Extraction</h3>
+                    <p class="text-gray-400 text-sm">Generate complete, error-free bills of materials directly from your 3D models in seconds.</p>
+                </div>
+                <div class="bg-black border border-white/10 p-8 rounded-2xl hover:border-indigo-500/50 transition flex flex-col">
+                    <div class="mb-6 flex-1">
+                        <img src="assets/services/smart_filter.png" alt="Hardware Filtering" class="w-full h-48 object-cover rounded-lg border border-white/5 bg-zinc-900">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-indigo-400">Smart Hardware Filtering</h3>
+                    <p class="text-gray-400 text-sm">Automatically separate fasteners, hinges, and sliders from the main panel list for accurate inventory.</p>
+                </div>
+                <div class="bg-black border border-white/10 p-8 rounded-2xl hover:border-indigo-500/50 transition flex flex-col">
+                    <div class="mb-6 flex-1">
+                        <img src="assets/services/cnc_geometry.png" alt="CNC Geometry" class="w-full h-48 object-cover rounded-lg border border-white/5 bg-zinc-900">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">CNC-Ready DXF Export</h3>
+                    <p class="text-gray-400 text-sm">Export clean, layer-specific DXF files ready for immediate nesting without manual cleanup.</p>
+                </div>
+                <div class="bg-black border border-white/10 p-8 rounded-2xl hover:border-indigo-500/50 transition flex flex-col">
+                    <div class="mb-6 flex-1">
+                        <img src="assets/services/batch_processing.png" alt="Batch Processing UI" class="w-full h-48 object-cover rounded-lg border border-white/5 bg-zinc-900">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">High-Volume Batching</h3>
+                    <p class="text-gray-400 text-sm">Process hundreds of individual parts and complex sub-assemblies in a single execution.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Developer -->
+    <section id="developer" class="py-24 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="text-indigo-500 font-bold tracking-widest uppercase text-xs">The Developer</span>
+                <h2 class="text-3xl font-bold mt-4 mb-6">Built by an Engineer, <br>For Engineers.</h2>
+                <p class="text-gray-400 leading-relaxed mb-6 text-sm">
+                    Hi, I'm Malek Mousa. As a Mechanical Engineer, I understand firsthand the frustration of spending hours manually extracting BOMs and preparing DXF files for production.
+                </p>
+                <div class="mt-8 flex items-center gap-4">
+                    <a href="https://www.linkedin.com/in/malek-mousa-smartdxf" target="_blank" class="flex items-center gap-2 text-indigo-400 hover:text-indigo-300 font-bold text-sm transition">
+                        <i class="fab fa-linkedin text-xl"></i> Connect with Malek
+                    </a>
+                </div>
+            </div>
+            <div class="bg-zinc-900 border border-white/10 p-8 rounded-2xl">
+                <h3 class="text-xl font-bold mb-6 border-b border-white/10 pb-4">System Requirements</h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3 text-sm">
+                        <i class="fas fa-check-circle text-indigo-500 mt-1"></i>
+                        <span>Optimized for Autodesk Inventor 2026</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-sm">
+                        <i class="fas fa-check-circle text-indigo-500 mt-1"></i>
+                        <span>Windows 10 / Windows 11</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="py-24 border-t border-white/5 bg-zinc-950 text-center">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-4">Ready to Optimize Your Workflow?</h2>
+            <p class="text-gray-400 mb-12">Request a 14-day free trial or discuss custom automation solutions.</p>
+            
+            <form id="contact-form" class="space-y-6 bg-black p-8 rounded-2xl border border-white/10 text-left">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="flex flex-col gap-2 text-xs font-semibold text-gray-400 uppercase">
+                        <label>Name</label>
+                        <input type="text" id="user-name" required class="bg-zinc-900 border border-white/10 rounded-md px-4 py-3 text-white text-sm focus:border-indigo-500 outline-none" placeholder="Your Name">
+                    </div>
+                    <div class="flex flex-col gap-2 text-xs font-semibold text-gray-400 uppercase">
+                        <label>Company</label>
+                        <input type="text" id="user-company" required class="bg-zinc-900 border border-white/10 rounded-md px-4 py-3 text-white text-sm focus:border-indigo-500 outline-none" placeholder="Company Name">
+                    </div>
+                </div>
+                <div class="flex flex-col gap-2 text-xs font-semibold text-gray-400 uppercase">
+                    <label>Message</label>
+                    <textarea id="user-message" rows="4" required class="bg-zinc-900 border border-white/10 rounded-md px-4 py-3 text-white text-sm focus:border-indigo-500 outline-none" placeholder="I'm interested in trying OptiCAM Nexus..."></textarea>
+                </div>
+                <button type="button" onclick="sendMail()" class="w-full bg-indigo-600 text-white py-4 rounded-md font-bold hover:bg-indigo-700 transition">Request Free Trial via Email</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5 bg-black">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8 text-center md:text-left">
+            <div>
+                <div class="flex items-center justify-center md:justify-start gap-2 mb-4 font-bold text-white">
+                    <i class="fas fa-cogs text-indigo-600"></i> OptiCAM Nexus
+                </div>
+                <p class="text-gray-500 text-xs leading-relaxed max-w-xs mx-auto md:mx-0">Industry-leading CAD-to-CAM automation for Autodesk Inventor.</p>
+            </div>
+            <div class="flex flex-col gap-2">
+                <h4 class="text-white text-sm font-bold mb-2 uppercase">Legal</h4>
+                <a href="privacy.html" class="text-gray-500 hover:text-white text-xs transition">Privacy Policy</a>
+                <a href="eula.html" class="text-gray-500 hover:text-white text-xs transition">EULA</a>
+            </div>
+            <div class="flex flex-col gap-2">
+                <h4 class="text-white text-sm font-bold mb-2 uppercase">Support</h4>
+                <a href="mailto:malek.hasanmousa@gmail.com" class="text-gray-500 hover:text-white text-xs transition">malek.hasanmousa@gmail.com</a>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-white/10 text-gray-600 text-xs">
+            &copy; 2026 Malek Mousa. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        function sendMail() {
+            const name = document.getElementById('user-name').value;
+            const company = document.getElementById('user-company').value;
+            const message = document.getElementById('user-message').value;
+            
+            if(!name || !company || !message) { alert("Please fill all fields"); return; }
+            
+            const subject = encodeURIComponent(`OptiCAM Nexus Trial Request - ${name}`);
+            const body = encodeURIComponent(`Name: ${name}\nCompany: ${company}\n\nMessage:\n${message}`);
+            
+            window.location.href = `mailto:malek.hasanmousa@gmail.com?subject=${subject}&body=${body}`;
+        }
+    </script>
+</body>
+</html>
